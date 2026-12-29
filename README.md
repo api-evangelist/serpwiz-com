@@ -72,16 +72,26 @@ SerpWiz provides real‑time Google Search and Google Maps results via a simple 
 
 Everything profiled for SerpWiz is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/serpwiz-com/](https://apis.io/providers/serpwiz-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (8)
 
 - [SerpWiz Account API](https://apis.io/apis/serpwiz-com/serpwiz-com-account-api/) — The Account API from SerpWiz, for account.
 - [SerpWiz Batches API](https://apis.io/apis/serpwiz-com/serpwiz-com-batches-api/) — The Batches API from SerpWiz, for batches.
 - [SerpWiz Google API](https://apis.io/apis/serpwiz-com/serpwiz-com-google-api/) — The Google API from SerpWiz, for google.
 - [SerpWiz Rank Tracker API](https://apis.io/apis/serpwiz-com/serpwiz-com-rank-tracker-api/) — The Rank Tracker API from SerpWiz, for rank tracker.
+- [SerpWiz Google Maps API](https://apis.io/apis/serpwiz-com/serpwiz-com-google-maps-api/) — Places from Google Maps with reviews, photos and popular times.
+- [SerpWiz Google Search API](https://apis.io/apis/serpwiz-com/serpwiz-com-google-search-api/) — Live Google web results as JSON.
+- [SerpWiz Payments API](https://apis.io/apis/serpwiz-com/serpwiz-com-payments-api/) — Buy query credit with USDC over the x402 protocol: no account or signup, the payment returns an API key.
+- [SerpWiz Rank API](https://apis.io/apis/serpwiz-com/serpwiz-com-rank-api/) — Where a domain or business ranks, and rank tracker projects.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Serpwiz Com Webhooks](https://apis.io/asyncapis/serpwiz-com/serpwiz-com-webhooks/)
 
 #### Agentic access (1)
 
@@ -125,6 +135,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [SerpWiz Trust Center](https://apis.io/security/serpwiz-com/serpwiz-com-trust-center/)
 - [SerpWiz Vulnerability Disclosure](https://apis.io/security/serpwiz-com/serpwiz-com-vulnerability-disclosure/)
 
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [SerpWiz Scopes](https://apis.io/scopes/serpwiz-com/serpwiz-com-scopes/)
+
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
@@ -160,35 +176,35 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 88.3** — exemplar · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 56.7** — strong · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 91.1 |
-| Contract quality | 64.0 |
-| Contract governance | 91.2 |
-| Operational transparency | 92.4 |
-| Developer ergonomics | 80.7 |
-| Access clarity | 86.8 |
+| Discoverability | 71.4 |
+| Contract quality | 70.8 |
+| Contract governance | 22.0 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 62.2 |
+| Access clarity | 61.7 |
 
-**Agent readiness 69.2** — agent-ready (gated down from agent-native)
+**Agent readiness 51.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | served (partial credit) |
-| Idempotency | documented (partial credit) |
+| Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | verified |
-| Event Surface Described | documented (partial credit) |
+| Event Surface Described | — |
 | Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
-| Agent Card | conformant |
+| Consent Identity | — |
+| Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
@@ -197,9 +213,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | yes |
+| Onboarding Descriptor | — |
 | Dns Aid Index | na |
-| Markdown Negotiation | yes |
+| Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 | Oss Agent Tooling | na |
 | Cli | na |
@@ -210,7 +226,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 64.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 20.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/serpwiz-com/](https://apis.io/providers/serpwiz-com/).
 
