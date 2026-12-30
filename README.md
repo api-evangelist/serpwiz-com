@@ -176,18 +176,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.7** — strong · rubric 0.43.0 · scored 2026-12-26
+**Kin Score 84.2** — exemplar · rubric 0.44.1 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 70.8 |
-| Contract governance | 22.0 |
-| Operational transparency | 33.3 |
-| Developer ergonomics | 62.2 |
-| Access clarity | 61.7 |
+| Discoverability | 91.1 |
+| Contract quality | 76.8 |
+| Contract governance | 34.1 |
+| Operational transparency | 92.4 |
+| Developer ergonomics | 76.2 |
+| Access clarity | 89.4 |
 
-**Agent readiness 51.6** — agent-ready (gated down from agent-native)
+**Agent readiness 69.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -196,15 +196,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
+| Idempotency | documented (partial credit) |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | — |
+| Event Surface Described | verified |
 | Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
-| Consent Identity | — |
-| Agent Card | — |
+| Consent Identity | signal |
+| Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
@@ -213,20 +213,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
+| Onboarding Descriptor | yes |
 | Dns Aid Index | na |
-| Markdown Negotiation | na |
+| Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
 | Oss Agent Tooling | na |
 | Cli | na |
 | Oss License Coverage | na |
-| Usage API | na |
+| Usage API | yes |
 | MCP Registry Listing | na |
 | Model Metadata | na |
 | Per Operation Cost Declared | na |
-| Ratelimit Headers Declared | na |
+| Ratelimit Headers Declared | full |
 
-**Regulatory alignment 20.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 64.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/serpwiz-com/](https://apis.io/providers/serpwiz-com/).
 
